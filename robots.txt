@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rebekajoias.lukesites.com.br/sitemap.xml
